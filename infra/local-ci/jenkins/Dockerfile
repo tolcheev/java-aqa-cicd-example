@@ -1,4 +1,4 @@
-FROM jenkins/jenkins:2.568.3-jdk21
+FROM jenkins/jenkins:2.592-jdk21
 
 USER root
 
